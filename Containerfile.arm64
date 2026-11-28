@@ -2,7 +2,7 @@
 # Proxmox Backup Client Containerfile for ARM64
 #
 
-FROM ghcr.io/linuxserver/baseimage-debian:trixie@sha256:bc626050e94590c7cab4c535efd77627dcb3f51bc2da696e2078179f9dca88cd
+FROM ghcr.io/linuxserver/baseimage-debian:trixie@sha256:c20115d325106d012e0510eaa563ee694a4b3807b5f0a3e8cf90a02378f23b00
 
 LABEL maintainer="coxde"
 
