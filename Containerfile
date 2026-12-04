@@ -2,7 +2,7 @@
 # Proxmox Backup Client Containerfile.
 #
 
-FROM ghcr.io/linuxserver/baseimage-debian:trixie@sha256:c20115d325106d012e0510eaa563ee694a4b3807b5f0a3e8cf90a02378f23b00
+FROM ghcr.io/linuxserver/baseimage-debian:trixie@sha256:547d1ef705ff067de9202852f51a0a7613f8cf7d9c4bc7a7049524610285a706
 
 LABEL maintainer="coxde"
 
