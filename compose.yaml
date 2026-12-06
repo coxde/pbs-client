@@ -1,6 +1,6 @@
 services:
     pbs-client:
-        image: ghcr.io/coxde/pbs-client:latest@sha256:94a559c2f296dba1fe3a4dcf95ed942fe9d4cc11d50446bfc67a0f868cfbc7a0
+        image: ghcr.io/coxde/pbs-client:latest@sha256:a8731384dcfe041ec5cc4ec4be06e7eb310a00adbbd6e59eb2139bdb132c471e
         # Adjust the container name and hostname to change the naming within the PBS server
         # backups, e.g. this would set ``host/pbs-client``.
         container_name: pbs-client
